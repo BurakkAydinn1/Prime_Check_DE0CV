@@ -8,6 +8,12 @@ This project implements a system on the **DE0-CV FPGA board** that allows users 
 * **FSM Control:** 4-mode operation controlled via switches.
 * **Interactive UI:** Uses Buttons (KEY) for control and LEDs (LEDR) for status/results.
 
+## 🎥 Project Demo
+
+Click the image below to watch the demo video:
+
+[![Watch the video](https://img.youtube.com/vi/cG5goxiXA3I/0.jpg)](https://www.youtube.com/watch?v=cG5goxiXA3I)
+
 ## 🛠️ Hardware Setup
 * **Board:** Terasic DE0-CV (Cyclone V)
 * **Clock:** 50 MHz
