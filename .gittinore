@@ -1,0 +1,14 @@
+# Quartus gereksiz dosyalari
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.sof
+*.pof
+*.rpt
+*.summary
+*.jdi
+*.pin
+*.qws
+*.smsg

@@ -1,0 +1,26 @@
+
+State Machine - |prime_top_de0_cv|current_state
+Name current_state.S_RESET_RAM_NEXT_ADDR current_state.S_RESET_RAM_WRITE_ZERO current_state.S_RESET_RAM_START current_state.S_SHOW_RESULT current_state.S_PRIME_CHECK_WAIT_DONE current_state.S_PRIME_CHECK_START current_state.S_READ_WAIT_RAM_DATA current_state.S_READ_REQUEST_RAM current_state.S_READ_WAIT_KEY current_state.S_READ_SETUP current_state.S_WRITE_DONE current_state.S_WRITE_EXECUTE current_state.S_WRITE_WAIT_KEY current_state.S_WRITE_SETUP current_state.S_IDLE current_state.S_INIT 
+current_state.S_INIT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+current_state.S_IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+current_state.S_WRITE_SETUP 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+current_state.S_WRITE_WAIT_KEY 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+current_state.S_WRITE_EXECUTE 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+current_state.S_WRITE_DONE 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+current_state.S_READ_SETUP 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+current_state.S_READ_WAIT_KEY 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+current_state.S_READ_REQUEST_RAM 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+current_state.S_READ_WAIT_RAM_DATA 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+current_state.S_PRIME_CHECK_START 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+current_state.S_PRIME_CHECK_WAIT_DONE 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+current_state.S_SHOW_RESULT 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+current_state.S_RESET_RAM_START 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+current_state.S_RESET_RAM_WRITE_ZERO 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+current_state.S_RESET_RAM_NEXT_ADDR 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |prime_top_de0_cv|prime_number_checker:the_prime_checker|current_state
+Name current_state.S_FINISH current_state.S_CHECK current_state.S_INIT current_state.S_IDLE 
+current_state.S_IDLE 0 0 0 0 
+current_state.S_INIT 0 0 1 1 
+current_state.S_CHECK 0 1 0 1 
+current_state.S_FINISH 1 0 0 1 

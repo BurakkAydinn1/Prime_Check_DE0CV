@@ -1,0 +1,98 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/intelFPGA_lite/18.1/PA1/simulation/modelsim
+vprime_number_checker
+Z1 !s110 1747397573
+!i10b 1
+!s100 X8H=dJ=>_Y182dTS96H_=3
+I=3^nD;IOGYzIh3GUncMkL2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1747235242
+8C:/intelFPGA_lite/18.1/PA1/prime_number_checker.v
+FC:/intelFPGA_lite/18.1/PA1/prime_number_checker.v
+L0 4
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1747397573.000000
+!s107 C:/intelFPGA_lite/18.1/PA1/prime_number_checker.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/intelFPGA_lite/18.1/PA1|C:/intelFPGA_lite/18.1/PA1/prime_number_checker.v|
+!i113 1
+Z5 o-vlog01compat -work work
+Z6 !s92 -vlog01compat -work work +incdir+C:/intelFPGA_lite/18.1/PA1
+Z7 tCvgOpt 0
+vprime_tb
+R1
+!i10b 1
+!s100 WakbA<@GaR7dSBHE_khd?0
+I_Xc3:D[HeFAECOa8Nek7E2
+R2
+R0
+w1747389785
+8C:/intelFPGA_lite/18.1/PA1/prime_tb.v
+FC:/intelFPGA_lite/18.1/PA1/prime_tb.v
+L0 6
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/intelFPGA_lite/18.1/PA1/prime_tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/intelFPGA_lite/18.1/PA1|C:/intelFPGA_lite/18.1/PA1/prime_tb.v|
+!i113 1
+R5
+R6
+R7
+vprime_top_de0_cv
+R1
+!i10b 1
+!s100 K81M4iAAP;GVbkCmhS4BZ3
+IH^DE1oi_YJM25z9PzFcjZ1
+R2
+R0
+w1747389591
+8C:/intelFPGA_lite/18.1/PA1/prime_top_de0_cv.v
+FC:/intelFPGA_lite/18.1/PA1/prime_top_de0_cv.v
+L0 9
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/intelFPGA_lite/18.1/PA1/prime_top_de0_cv.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/intelFPGA_lite/18.1/PA1|C:/intelFPGA_lite/18.1/PA1/prime_top_de0_cv.v|
+!i113 1
+R5
+R6
+R7
+vram_128x8_writable
+!s110 1747397572
+!i10b 1
+!s100 1k;jk51_YXb[P?QFBIb<G3
+IAOzhlV=BnA6ioX5WE:c@J1
+R2
+R0
+w1747347905
+8C:/intelFPGA_lite/18.1/PA1/ram_128x8_writable.v
+FC:/intelFPGA_lite/18.1/PA1/ram_128x8_writable.v
+L0 4
+R3
+r1
+!s85 0
+31
+!s108 1747397572.000000
+!s107 C:/intelFPGA_lite/18.1/PA1/ram_128x8_writable.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/intelFPGA_lite/18.1/PA1|C:/intelFPGA_lite/18.1/PA1/ram_128x8_writable.v|
+!i113 1
+R5
+R6
+R7

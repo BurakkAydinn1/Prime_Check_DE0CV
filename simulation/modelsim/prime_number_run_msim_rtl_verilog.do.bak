@@ -1,0 +1,11 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vlog -vlog01compat -work work +incdir+C:/intelFPGA_lite/18.1/PA1 {C:/intelFPGA_lite/18.1/PA1/ram_128x8_writable.v}
+vlog -vlog01compat -work work +incdir+C:/intelFPGA_lite/18.1/PA1 {C:/intelFPGA_lite/18.1/PA1/prime_top_de0_cv.v}
+vlog -vlog01compat -work work +incdir+C:/intelFPGA_lite/18.1/PA1 {C:/intelFPGA_lite/18.1/PA1/prime_number_checker.v}
+
